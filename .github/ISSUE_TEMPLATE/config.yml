@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/orgs/cardeahq/discussions
+    about: Usage questions, ideas and show-and-tell.
+  - name: Request a pilot
+    url: https://cardeahq.com/#pilot
+    about: Cardea is in early access — talk to us about running it.
+  - name: Report a security vulnerability
+    url: https://github.com/cardeahq/cardea-gateway/security/advisories/new
+    about: Please report security issues privately, never in a public issue.
+  - name: Contact
+    url: mailto:contact@cardeahq.com
+    about: Anything else.
